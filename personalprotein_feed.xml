@@ -78,7 +78,7 @@
     <title>Bakeiwit Speculoos 1 kilo</title>
     <price>46.83</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>bakeiwit-speculoos-1-kilo</handle>
   </product>
   <product>
@@ -123,7 +123,7 @@
     <title>Bakeiwit Chocolade 1 kilo</title>
     <price>46.73</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>bakeiwit-chocolade-1kg</handle>
   </product>
   <product>
