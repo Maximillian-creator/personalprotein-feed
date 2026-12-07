@@ -4839,7 +4839,7 @@ Suikervrij &amp; Lactosearm&lt;/p&gt;
         <barcode/>
         <price>46.83</price>
         <compare_at_price/>
-        <available>false</available>
+        <available>true</available>
         <variant_title>Bakeiwit Neutraal 1 kilo</variant_title>
         <option1>Bakeiwit Neutraal 1 kilo</option1>
         <weight>1000</weight>
@@ -7195,7 +7195,7 @@ Suikervrij &amp; Lactosearm&lt;/p&gt;
         <barcode/>
         <price>14.95</price>
         <compare_at_price/>
-        <available>false</available>
+        <available>true</available>
         <variant_title>Bakeiwit Neutraal 300 gram</variant_title>
         <option1>Bakeiwit Neutraal 300 gram</option1>
         <weight>300</weight>
@@ -11639,7 +11639,7 @@ Bewezen prestatieverhogend effect&lt;/p&gt;
         <barcode/>
         <price>13.95</price>
         <compare_at_price/>
-        <available>false</available>
+        <available>true</available>
         <variant_title>Creatine 500 gram</variant_title>
         <option1>Creatine 500 gram</option1>
         <weight>500</weight>
@@ -19162,7 +19162,7 @@ waarvan suikers/of which sugars&lt;/p&gt;
         <barcode/>
         <price>74.50</price>
         <compare_at_price/>
-        <available>false</available>
+        <available>true</available>
         <variant_title>Pure Whey 2KG</variant_title>
         <option1>Pure Whey 2KG</option1>
         <weight>2000</weight>
