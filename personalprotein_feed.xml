@@ -69,7 +69,7 @@
     <title>Bakeiwit Neutraal 1 kilo</title>
     <price>46.83</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>bakeiwit-neutraal-300-1-kilo</handle>
   </product>
   <product>
@@ -105,7 +105,7 @@
     <title>Bakeiwit Neutraal 300 gram</title>
     <price>14.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>bakeiwit-neutraal-300-gram</handle>
   </product>
   <product>
@@ -114,7 +114,7 @@
     <title>Bakeiwit Speculoos 300 gram</title>
     <price>14.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>bakeiwit-speculoos-300-gram</handle>
   </product>
   <product>
@@ -123,7 +123,7 @@
     <title>Bakeiwit Chocolade 1 kilo</title>
     <price>46.73</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>bakeiwit-chocolade-1kg</handle>
   </product>
   <product>
@@ -132,7 +132,7 @@
     <title>Bakeiwit Vanille 1 kilo</title>
     <price>46.73</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>bakeiwit-vanille-1kg</handle>
   </product>
   <product>
@@ -141,7 +141,7 @@
     <title>Bakeiwit Chocolade 300 gram</title>
     <price>14.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>bakeiwit-chocolade-300-gram</handle>
   </product>
   <product>
@@ -150,7 +150,7 @@
     <title>Bakeiwit Vanille 300 gram</title>
     <price>14.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>bakeiwit-vanille-300-gram</handle>
   </product>
   <product>
