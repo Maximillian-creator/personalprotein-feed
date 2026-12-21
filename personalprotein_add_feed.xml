@@ -4839,7 +4839,7 @@ Suikervrij &amp; Lactosearm&lt;/p&gt;
         <barcode/>
         <price>46.83</price>
         <compare_at_price/>
-        <available>true</available>
+        <available>false</available>
         <variant_title>Bakeiwit Neutraal 1 kilo</variant_title>
         <option1>Bakeiwit Neutraal 1 kilo</option1>
         <weight>1000</weight>
@@ -7195,7 +7195,7 @@ Suikervrij &amp; Lactosearm&lt;/p&gt;
         <barcode/>
         <price>14.95</price>
         <compare_at_price/>
-        <available>true</available>
+        <available>false</available>
         <variant_title>Bakeiwit Neutraal 300 gram</variant_title>
         <option1>Bakeiwit Neutraal 300 gram</option1>
         <weight>300</weight>
@@ -7974,7 +7974,7 @@ Suikervrij &amp; Lactosearm&lt;/p&gt;
         <barcode/>
         <price>14.95</price>
         <compare_at_price/>
-        <available>true</available>
+        <available>false</available>
         <variant_title>Bakeiwit Speculoos 300 gram</variant_title>
         <option1>Bakeiwit Speculoos 300 gram</option1>
         <weight>300</weight>
@@ -8753,7 +8753,7 @@ Suikervrij &amp; Lactosearm&lt;/p&gt;
         <barcode/>
         <price>46.73</price>
         <compare_at_price/>
-        <available>true</available>
+        <available>false</available>
         <variant_title>Bakeiwit Chocolade 1 kilo</variant_title>
         <option1>Bakeiwit Chocolade 1 kilo</option1>
         <weight>1000</weight>
@@ -9532,7 +9532,7 @@ Suikervrij &amp; Lactosearm&lt;/p&gt;
         <barcode/>
         <price>46.73</price>
         <compare_at_price/>
-        <available>true</available>
+        <available>false</available>
         <variant_title>Bakeiwit Vanille 1 kilo</variant_title>
         <option1>Bakeiwit Vanille 1 kilo</option1>
         <weight>1000</weight>
@@ -10311,7 +10311,7 @@ Suikervrij &amp; Lactosearm&lt;/p&gt;
         <barcode/>
         <price>14.95</price>
         <compare_at_price/>
-        <available>true</available>
+        <available>false</available>
         <variant_title>Bakeiwit Chocolade 300 gram</variant_title>
         <option1>Bakeiwit Chocolade 300 gram</option1>
         <weight>300</weight>
@@ -11090,7 +11090,7 @@ Suikervrij &amp; Lactosearm&lt;/p&gt;
         <barcode/>
         <price>14.95</price>
         <compare_at_price/>
-        <available>true</available>
+        <available>false</available>
         <variant_title>Bakeiwit Vanille 300 gram</variant_title>
         <option1>Bakeiwit Vanille 300 gram</option1>
         <weight>300</weight>
