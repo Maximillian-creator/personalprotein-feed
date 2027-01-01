@@ -6,7 +6,7 @@
     <title>Pure Whey Isolate 2KG</title>
     <price>82.90</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>pure-whey-isolate-2kg-2</handle>
   </product>
   <product>
@@ -60,7 +60,7 @@
     <title>Vitamine D3 240 st.</title>
     <price>10.27</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>vitamine-d3-240-st</handle>
   </product>
   <product>
@@ -159,7 +159,7 @@
     <title>Vanilla Shot</title>
     <price>4.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>vanilla-shot</handle>
   </product>
   <product>
@@ -168,7 +168,7 @@
     <title>Creatine 500 gram</title>
     <price>13.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>creatine-500-gram</handle>
   </product>
   <product>
@@ -186,7 +186,7 @@
     <title>Protein Pancake Mix 1kg</title>
     <price>24.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>protein-pancake-mix-1kg</handle>
   </product>
   <product>
@@ -231,7 +231,7 @@
     <title>Creatine 250 gram</title>
     <price>9.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>creatine-250gram</handle>
   </product>
   <product>
@@ -240,7 +240,7 @@
     <title>Isotone sportdrank Lime 500 gram</title>
     <price>9.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>isotone-sportdrank-lime-500gram</handle>
   </product>
   <product>
@@ -312,7 +312,7 @@
     <title>Pure Whey 1KG</title>
     <price>38.00</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>pure-whey-1kg</handle>
   </product>
   <product>
@@ -330,7 +330,7 @@
     <title>Pure Whey Isolate 1KG</title>
     <price>47.50</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>pure-whey-isolate-1kg</handle>
   </product>
   <product>
@@ -339,7 +339,7 @@
     <title>Banana Shot</title>
     <price>4.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>banana-shot</handle>
   </product>
   <product>
@@ -348,7 +348,7 @@
     <title>Coconut Shot</title>
     <price>4.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>coconut-shot</handle>
   </product>
   <product>
@@ -357,7 +357,7 @@
     <title>Chocolate Shot</title>
     <price>4.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>chocolate-shot</handle>
   </product>
   <product>
@@ -366,7 +366,7 @@
     <title>Clear Red Fruit Shot</title>
     <price>4.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>red-fruit-shot</handle>
   </product>
   <product>
@@ -375,7 +375,7 @@
     <title>Strawberry Shot</title>
     <price>4.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>strawberry-shot</handle>
   </product>
   <product>
@@ -393,7 +393,7 @@
     <title>Clear Raspberry Shot</title>
     <price>4.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>raspberry-shot</handle>
   </product>
   <product>
@@ -402,7 +402,7 @@
     <title>Caramel Shot</title>
     <price>4.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>caramel-shot</handle>
   </product>
   <product>
@@ -429,7 +429,7 @@
     <title>Clear Whey Isolate 750gr</title>
     <price>45.50</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>clear-whey-isolate-750gr</handle>
   </product>
   <product>
@@ -438,7 +438,7 @@
     <title>Clear Tropical Shot</title>
     <price>4.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>clear-tropical-shot</handle>
   </product>
   <product>
@@ -501,7 +501,7 @@
     <title>Clear Ice Tea Peach Shot</title>
     <price>4.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>ice-tea-peach-shot</handle>
   </product>
   <product>
@@ -519,7 +519,7 @@
     <title>Vegan Soy Protein 1kg</title>
     <price>22.95</price>
     <compare_at_price/>
-    <available>true</available>
+    <available>false</available>
     <handle>vegan-soy-protein-1-kg</handle>
   </product>
   <product>
